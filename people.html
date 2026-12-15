@@ -25,6 +25,20 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 <link href='http://fonts.googleapis.com/css?family=Varela+Round' rel='stylesheet' type='text/css'>
 
 <style>
+.conference-photos {
+   margin: 1em 0 2em;
+   max-width: calc(940px + 1em);
+   display: grid;
+   /* Match the photos' heights while preserving both aspect ratios. */
+   grid-template-columns: 900fr 1181fr;
+   gap: 1em;
+}
+.conference-photos figure { margin: 0; min-width: 0; }
+.conference-photos img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) {
+   .conference-photos { grid-template-columns: 1fr; }
+}
+.conference-photos figcaption { padding-top: 0.5em; }
 .graduation-photos {
    display: flex;
    flex-wrap: wrap;
@@ -175,6 +189,18 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
        
       <div class="company">
             <h3 class="clr1">Group Photos</h3>
+         <li>
+         <div class="conference-photos">
+            <figure>
+               <img src="images/group_photos/neurips_2026_anthony_mingrui.jpg" width="1600" height="1181" alt="Anthony (left) and Mingrui (right) presenting at NeurIPS 2026."/>
+               <figcaption>Poster presentation at NeurIPS 2026 (December 2026).<br>Left to Right: Anthony, Mingrui.</figcaption>
+            </figure>
+            <figure>
+               <img src="images/group_photos/neurips_2026_presentation.jpg" width="1600" height="900" alt="Poster presentation and discussion at NeurIPS 2026."/>
+               <figcaption>Poster discussion with attendees at NeurIPS 2026 (December 2026).</figcaption>
+            </figure>
+         </div>
+         </li>
          <li>
          <br>
          <div class="graduation-photos">
